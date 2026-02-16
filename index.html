@@ -3,12 +3,23 @@
   <head>
     <meta charset="UTF-8" />
     <link rel="icon" type="image/svg+xml" href="/FilmTrace/favicon.svg" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0" />
+    <meta name="color-scheme" content="light dark" />
     <title>Film by Lomine - Cari Film</title>
-    <script type="module" crossorigin src="/FilmTrace/assets/index-JazrbRXP.js"></script>
-    <link rel="stylesheet" crossorigin href="/FilmTrace/assets/index-BqFz7StC.css">
+    <script>
+      (function() {
+        var stored = localStorage.getItem('film-lomine-dark');
+        var isDark = stored === null ? true : stored === 'true';
+        var bg = isDark ? '#0F0F0F' : '#E5E5E5';
+        document.documentElement.classList.toggle('dark', isDark);
+        document.documentElement.style.backgroundColor = bg;
+        document.body.style.backgroundColor = bg;
+      })();
+    </script>
+    <script type="module" crossorigin src="/FilmTrace/assets/index-BUPJTUDY.js"></script>
+    <link rel="stylesheet" crossorigin href="/FilmTrace/assets/index-DZy3NHUI.css">
   </head>
-  <body>
+  <body class="min-h-screen" style="margin:0">
     <div id="root"></div>
   </body>
 </html>
